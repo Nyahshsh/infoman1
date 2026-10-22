@@ -1,0 +1,7 @@
+# Lab 1 Reflection
+
+The MySQL server I installed shows the advantage of reduced data redundancy and better data consistency over file-based systems. In a file-based system, each office keeps its own copy of student records in separate files, so the same information gets duplicated and often goes out of sync. For example, a student's address might be updated in the registrar's file but not in the accounting file. With MySQL, all records live in one central place that many users can access at once, so there is only one up-to-date version of each record.
+
+Once this database stores real student data, the first DBA responsibility that becomes relevant is security and access control. This is because student records contain private information like grades, addresses, and contact details, so only authorized people should be able to see or change them. Without proper user accounts and permissions, anyone who connects to the server could read or edit everything.
+
+This connects to the advantage above because centralizing the data in one place is what makes it consistent, but it also means that one place holds everything. Protecting that single database becomes critical, so the DBA must control who has access before anything else.
