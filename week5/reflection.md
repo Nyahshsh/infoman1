@@ -1,0 +1,4 @@
+
+I learned that SELECT statements are safe to use when exploring a database because they only show the information stored in the tables without changing or deleting anything. They help users find and check specific records easily. Unlike SELECT, DDL statements can create, change, or delete database structures, while DML statements can add, update, or delete records. This means that using DDL and DML requires more care because they can affect the actual database.
+
+For Task 4, I tried removing the quotation marks around the word 'Dog' in my query. The original query worked and displayed the pets classified as dogs. However, the modified query showed an unknown column error because MySQL treated Dog as a column name instead of a text value. I found the mistake by comparing the two queries and checking the WHERE condition. I learned that even small mistakes, such as missing quotation marks, can affect how a SQL query works.
