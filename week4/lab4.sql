@@ -48,6 +48,7 @@ CREATE TABLE vaccination_record (
 
 /* Task 4 */
 SHOW TABLES;
+
 DESCRIBE owner;
 DESCRIBE pet;
 DESCRIBE veterinarian;
