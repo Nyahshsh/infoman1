@@ -179,6 +179,7 @@ The WHERE condition removes NULL rows because it only accepts records that satis
 I compared INNER JOIN and LEFT JOIN based on how they display matching and unmatched records. I used examples from the previous tasks to understand when each join is useful and how incorrect filtering can affect query results.
 
 **Evidence (screenshot filename, output, or file reference in this folder):**
+
 I would use LEFT JOIN for an all-students roster because it displays every student, including those who have not placed any orders. For example, in Task 2, Ben Lim and Cara Yu still appeared even though they had no matching records in the orders table. On the other hand, I would use INNER JOIN for a completed sales report because it only displays students who have matching orders and actual transactions.
 
 One mistake I observed while working with joins was placing a condition in the WHERE clause when using LEFT JOIN. This caused students without orders to disappear from the results because their order dates were NULL. I fixed this by moving the date condition into the ON clause, allowing all students to remain in the result while only matching orders from August 2026.
